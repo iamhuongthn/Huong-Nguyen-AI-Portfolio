@@ -10,7 +10,7 @@ BizAssist AI separates information retrieval from calculation. Financial totals 
 
 ## Metrics should drive decisions
 
-NewsBot selects its classifier using training cross-validation rather than the held-out test set. PetGuard compares recall and inference tradeoffs. BizAssist checks fixed cases and automated tests. Each metric answers a different question. A high number is only useful when its denominator, scope and limitations are clear.
+NewsBot 2.0 reports held-out classification metrics and separately evaluates topic modeling and retrieval. Its query expansion experiment demonstrates why a more complex method should not replace a stronger baseline without evidence. PetGuard compares recall and inference tradeoffs. BizAssist checks fixed cases and automated tests. Each metric answers a different question. A high number is only useful when its denominator, scope and limitations are clear.
 
 ## A working demo is not a reliable product
 
@@ -18,4 +18,4 @@ My software engineering background makes me look beyond a successful notebook ex
 
 ## Next steps
 
-Improve independent evaluation, document individual contributions to team projects, test realistic failure scenarios and expand reproducible deployment workflows. The goal is not to add AI everywhere. It is to use the right technique where it creates measurable value.
+Improve independent evaluation, test realistic failure scenarios and expand reproducible deployment workflows. For NewsBot, independently verify article provenance and relevance judgments. For PetGuard, correct source repository authorship labeling and expand verified boundary cases. The goal is not to add AI everywhere. It is to use the right technique where it creates measurable value.

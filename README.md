@@ -12,8 +12,8 @@ I bring more than 12 years of software engineering experience to applied AI, wit
 
 | Course | Project | Evidence | Status |
 | --- | --- | --- | --- |
-| ITAI 1378 Computer Vision | [PetGuard AI](https://github.com/iamhuongthn/PetGuard-AI) | 83.61% detection recall on 50 COCO images; 96% provisional zone agreement on one mixed run | Final |
-| ITAI 2373 Natural Language Processing | [NewsBot Intelligence System](https://github.com/iamhuongthn/ITAI2373-NewsBot-Midterm) | 94.44% held-out accuracy; 97.01% cross-validation macro F1 | Individual midterm published |
+| ITAI 1378 Computer Vision | [PetGuard AI](https://github.com/iamhuongthn/PetGuard-AI) | 83.61% recall on 50 COCO images; 96% provisional agreement on one mixed zone run | Individual final |
+| ITAI 2373 Natural Language Processing | [NewsBot Intelligence System 2.0](https://github.com/iamhuongthn/ITAI2373-NewsBot-Final) | 96.53% held-out classifier accuracy; 96.26% held-out macro F1 | Individual final |
 | ITAI 2377 Data Science Artificial Intelligence | [BizAssist AI](https://github.com/iamhuongthn/BizAssist-AI) | 30 fixed manual cases and 9 automated tests passed | Individual final |
 
 These metrics describe different tasks and are not directly comparable. They are reported by the linked repositories, not independently replicated here. See [project evidence and limitations](CourseProjects.md).
@@ -34,7 +34,11 @@ Python, OpenCV, YOLO, PyTorch, scikit-learn, NLTK, spaCy, VADER, TF-IDF, sentenc
 
 [Project case studies](CourseProjects.md) · [Selected coursework](Coursework/README.md) · [Engineering reflection](Reflection.md)
 
-The implementation, notebooks, datasets documentation and results remain in their original repositories. The six computer vision labs are supporting coursework, not independent projects. Team contributions are credited at the source.
+Full implementations, dependencies and project evaluation artifacts remain in the linked repositories. The six computer vision labs are supporting coursework, not independent projects. PetGuard AI, NewsBot 2.0 and BizAssist AI are presented as individual final projects. The PetGuard source README currently contains an outdated team designation, which should be reconciled separately.
+
+## Ownership and evidence
+
+I developed the featured final projects individually. The portfolio links to source code, executed notebooks, saved evaluations and documented limitations. Metrics are specific to each project and have not been independently reproduced for this portfolio. See [project case studies](CourseProjects.md).
 
 ## Contact
 

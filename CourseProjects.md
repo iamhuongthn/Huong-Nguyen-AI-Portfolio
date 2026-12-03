@@ -2,7 +2,9 @@
 
 ## 01 | PetGuard AI
 
-**ITAI 1378 | Team final | Fixed camera proof of concept**
+**ITAI 1378 | Individual final | Fixed-camera proof of concept**
+
+**My contribution:** I completed the PetGuard AI proof of concept individually, including model comparison, application integration, restricted-zone logic, evaluation, and documentation. The source repository README still lists a team and needs a separate correction to reflect individual ownership.
 
 **Problem:** A pet detection alone cannot establish whether the animal entered a restricted area.
 
@@ -16,27 +18,27 @@
 
 **Run:** Follow the source README; open the final notebook in Colab or install requirements and run `python -m src.app` locally.
 
-[Source and team credits](https://github.com/iamhuongthn/PetGuard-AI) | [Final notebook](https://github.com/iamhuongthn/PetGuard-AI/blob/master/notebooks/PetGuard_AI_Final.ipynb) | [Model evaluation](https://github.com/iamhuongthn/PetGuard-AI/blob/master/notebooks/PetGuard_Model_Evaluation.ipynb) | [Results](https://github.com/iamhuongthn/PetGuard-AI/tree/master/results)
+[Source code](https://github.com/iamhuongthn/PetGuard-AI) | [Final notebook](https://github.com/iamhuongthn/PetGuard-AI/blob/master/notebooks/PetGuard_AI_Final.ipynb) | [Model evaluation](https://github.com/iamhuongthn/PetGuard-AI/blob/master/notebooks/PetGuard_Model_Evaluation.ipynb) | [Results](https://github.com/iamhuongthn/PetGuard-AI/tree/master/results)
 
-## 02 | NewsBot Intelligence System
+## 02 | NewsBot Intelligence System 2.0
 
-**ITAI 2373 | Individual midterm currently published**
+**ITAI 2373 | Individual final | Academic NLP prototype**
 
-**Problem:** Unstructured news articles are difficult to organize and analyze consistently.
+**Problem:** News articles contain several layers of information that simple category classification cannot capture. Reliable news intelligence needs to separate what a source says from what a statistical model infers.
 
-**Approach:** Eight NLP modules combine preprocessing, TF-IDF, POS and syntax analysis, VADER, NRC emotion associations, classification and named entity recognition. Compare Naive Bayes, logistic regression and SVM using a stratified split and five-fold cross-validation.
+**Approach:** The final system extends the midterm pipeline with LDA and NMF topic modeling, sentence-embedding retrieval, pretrained summarization, English/Vietnamese translation, deterministic conversational follow-ups, and an optional Flask interface. The classifier, retrieval system and language components are evaluated separately, with limitations noted for AI-assisted judgments.
 
-**Results:** The published README documents 1,440 articles after removing 50 duplicates from 1,490 records. Selected Naive Bayes achieved 94.44% held-out accuracy, 94.03% held-out macro F1 and 97.01% cross-validation macro F1. Selection used training cross-validation rather than the test set.
+**Recorded results:** On 1,440 unique BBC articles, the final classifier reports 96.53% held-out accuracy and 96.26% held-out macro F1 on 288 held-out articles. In a topic-modeling comparison, NMF achieved mean NPMI 0.3147 versus 0.1843 for LDA. Baseline semantic retrieval scored Precision@5 of 86.67% and judged-pool Recall@5 of 48.81% on nine queries with positive judgments. The extension evaluation found that query expansion reduced average Precision@5 to 80.00%, so baseline retrieval remains the default.
 
-**Key finding:** A strong classifier is not a complete intelligence system. Entity co-occurrence is not proof of a relationship; lexical emotion associations are not verified emotions or bias. Two external examples cannot establish external accuracy.
+**Key findings:** More sophisticated retrieval does not automatically produce better results. Precision and recall depend on the judgment pool, and an AI-assisted relevance label is not independent ground truth. Translation execution is not evidence of translation quality; the small bilingual paraphrase corpus cannot establish real-world cultural fairness. The final classifier uses a different configuration from the midterm, so their headline metrics are not a controlled improvement comparison.
 
-**Tools:** Python, NLTK, spaCy, scikit-learn, VADER, NRCLex.
+**Tools:** Python, scikit-learn, NLTK, spaCy, VADER, topic modeling, sentence embeddings, transformer models, Flask and Jupyter/Colab.
 
-**Run:** Open the notebook in Colab and follow the dataset and setup instructions in the source README.
+**Run:** Use the project Quickstart and Advanced Evaluation notebooks in Google Colab, or follow the local setup and evaluation commands in its README. The optional Flask web interface is not a production deployment.
 
-[Source](https://github.com/iamhuongthn/ITAI2373-NewsBot-Midterm) | [Midterm notebook](https://github.com/iamhuongthn/ITAI2373-NewsBot-Midterm/blob/master/notebooks/Midterm_NewsBot_Intelligence_System.ipynb) | [Dataset source](https://www.kaggle.com/c/learn-ai-bbc/data)
+**My contribution:** Individual implementation of the final NLP system, integrating the core and advanced analysis pipelines, evaluation, and documentation, with AI assistance disclosed in the project repository.
 
-**Publication status:** NewsBot 2.0 final artifacts are not verified in the current repository. Replace this section with final evidence only after publishing the final implementation.
+[Final source](https://github.com/iamhuongthn/ITAI2373-NewsBot-Final/tree/master) | [Quickstart notebook](https://github.com/iamhuongthn/ITAI2373-NewsBot-Final/blob/master/notebooks/NewsBot2_Quickstart.ipynb) | [Advanced evaluation notebook](https://github.com/iamhuongthn/ITAI2373-NewsBot-Final/blob/master/notebooks/NewsBot2_Advanced_Evaluation.ipynb) | [Final evidence and evaluation](https://github.com/iamhuongthn/ITAI2373-NewsBot-Final/tree/master/evaluation)
 
 ## 03 | BizAssist AI
 
@@ -58,4 +60,4 @@
 
 ## Evidence policy
 
-The project repositories are the source of truth. No model results have been regenerated for this portfolio. Project-specific dependencies, dataset instructions, saved outputs and attribution belong in those repositories. PetGuard is team work; the other published implementations identify individual contributions.
+The project repositories are the source of truth. No model results have been regenerated for this portfolio. Project-specific dependencies, dataset instructions, saved outputs and attribution belong in those repositories. All three featured final projects are presented as individual work, as confirmed by the author. PetGuard source README authorship labeling requires a separate update.
